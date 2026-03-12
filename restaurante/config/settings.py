@@ -75,21 +75,14 @@ WSGI_APPLICATION = 'config.wsgi.application'
 
 DATABASES = {
     "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
-    },
-    "supabase_ro": {
         "ENGINE": "django.db.backends.postgresql",
         "NAME": "postgres",
-        "USER": "student_readonly.pepuqhrltqfdagvhoxxc",
-        "PASSWORD": "lectura123",
-        "HOST": "aws-0-us-west-2.pooler.supabase.com",
+        "USER": "postgres.xaffinbrnxqanjjsklqq",
+        "PASSWORD": "ddjj26uzgo1",
+        "HOST": "aws-1-sa-east-1.pooler.supabase.com",
         "PORT": "6543",
-    },
+    }
 }
-
-# Database routers
-DATABASE_ROUTERS = ['config.db_routers.SupabaseRouter']
 
 
 # Password validation
